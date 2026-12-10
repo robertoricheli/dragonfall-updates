@@ -1,0 +1,41 @@
+{
+	"packs": [
+		{
+			"file": "cards-9cd0c5965c98.pck",
+			"name": "cards",
+			"sha256": "9cd0c5965c9899e41f0bd385c3c27537105131e54eb450c6ed97f0c13e993f1e",
+			"size": 25755500
+		},
+		{
+			"file": "audio-4dea3fff7bed.pck",
+			"name": "audio",
+			"sha256": "4dea3fff7bed02ebbd593b8d3bcffd49c22b50c6388c6fa990c413b79fb3cf6d",
+			"size": 9454264
+		},
+		{
+			"file": "video-d7eea9a57008.pck",
+			"name": "video",
+			"sha256": "d7eea9a5700811a8bc6bfe6b455b0970b7f581f91fccee129a8a61979207976f",
+			"size": 49483892
+		},
+		{
+			"file": "cosmeticos-bb8cc8db5cd8.pck",
+			"name": "cosmeticos",
+			"sha256": "bb8cc8db5cd8a1ef307e24065ab8417719bcffe8442180dd32390a9baf74ea80",
+			"size": 29061276
+		},
+		{
+			"file": "screens-a-a99b77b7a176.pck",
+			"name": "screens-a",
+			"sha256": "a99b77b7a176ea193274db7271e80376f879570e53295f337697e76a9af42d34",
+			"size": 45115348
+		},
+		{
+			"file": "screens-b-975b12950273.pck",
+			"name": "screens-b",
+			"sha256": "975b12950273786efd22e1ae649f5554c95508060ea3daf78de93163cc048c24",
+			"size": 47935188
+		}
+	],
+	"version": "1.51.138"
+}
